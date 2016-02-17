@@ -10,6 +10,14 @@ Pages:
 There are [mocks diagrams](https://github.com/saze1997/diplomawork1/blob/master/docs/diagrams/pdf/windows_mocks.pdf)
 and [transition diagrams](https://github.com/saze1997/diplomawork1/blob/master/docs/diagrams/pdf/client_windows.pdf) for transitions between them.
 
+Some other notes:
+
+* Some server queries:
+  * get all terms available for user
+  * add term
+  * grant access to term for user
+  * delete term
+
 ## Server side
 * Authentication
 * Term has category, creator, author
