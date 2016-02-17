@@ -1,3 +1,12 @@
+## Frontend
+Pages:
+
+1. Log in
+2. Register
+3. Main page
+4. Term page
+5. "Add term" page
+
 ## Server side
 * Authentication
 * Term has category, creator, author
