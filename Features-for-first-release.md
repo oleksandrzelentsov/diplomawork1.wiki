@@ -8,7 +8,7 @@ Pages:
 5. "Add term" page
 
 There are [mocks diagrams](https://github.com/saze1997/diplomawork1/blob/master/docs/diagrams/pdf/windows_mocks.pdf)
-and [transition diagrams between them](https://github.com/saze1997/diplomawork1/blob/master/docs/diagrams/pdf/client_windows.pdf).
+and [transition diagrams](https://github.com/saze1997/diplomawork1/blob/master/docs/diagrams/pdf/client_windows.pdf) for transitions between them.
 
 ## Server side
 * Authentication
