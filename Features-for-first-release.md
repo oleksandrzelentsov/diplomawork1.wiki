@@ -1,4 +1,4 @@
-## Frontend
+## Front-end
 Pages:
 
 1. Log in
@@ -18,7 +18,7 @@ Some other notes:
   * grant access to term for user
   * delete term
 
-## Server side
+## Back-end
 * Authentication
 * Term has category, creator, author
 * Term popularity model
