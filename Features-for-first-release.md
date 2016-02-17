@@ -7,6 +7,10 @@ Pages:
 4. Term page
 5. "Add term" page
 
+There are [mocks](https://github.com/saze1997/diplomawork1/blob/master/docs/diagrams/pdf/windows_mocks.pdf)
+and [transition](https://github.com/saze1997/diplomawork1/blob/master/docs/diagrams/pdf/client_windows.pdf)
+diagrams between them.
+
 ## Server side
 * Authentication
 * Term has category, creator, author
