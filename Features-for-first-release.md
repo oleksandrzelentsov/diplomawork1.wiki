@@ -29,11 +29,11 @@ and [transition diagrams](https://github.com/saze1997/diplomawork1/blob/master/d
   * log in
   * log out
 * URLs
-  * `/login`
-  * `/logout`
-  * `/register`
-  * `/terms`
-  * `/terms/add`
-  * `/terms/<number>`
-  * `/terms/<number>/delete`
-  * `/terms/<number>/upvote`
+  * `/login` - log in page
+  * `/logout` - log out page
+  * `/register` - registration form
+  * `/terms` - main form
+  * `/terms/add` - add new term
+  * `/terms/<number>` - term page
+  * `/terms/<number>/delete` - delete term
+  * `/terms/<number>/upvote` - term approvement
