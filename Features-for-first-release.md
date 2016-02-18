@@ -14,8 +14,8 @@ Some other notes:
 
 * Some server queries:
   * get all terms available for user
-  * add term
   * grant access to term for user
+  * add term
   * delete term
   * authenticate
   * log in
