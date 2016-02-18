@@ -19,7 +19,15 @@ Some other notes:
   * delete term
   * log in
   * log out
-
+* URLs
+  * `/login`
+  * `/logout`
+  * `/register`
+  * `/terms`
+  * `/terms/add`
+  * `/terms/<number>`
+  * `/terms/<number>/delete`
+  * `/terms/<number>/upvote`
 ## Back-end
 * Authentication
 * Term has category, creator, author
