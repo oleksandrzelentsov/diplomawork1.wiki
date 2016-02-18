@@ -17,7 +17,6 @@ Some other notes:
   * grant access to term for user
   * add term
   * delete term
-  * authenticate
   * log in
   * log out
 
