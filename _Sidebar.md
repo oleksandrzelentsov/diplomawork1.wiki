@@ -1,0 +1,3 @@
+[ ] 1.0 - Competition
+[ ] 2.0 - Analytics
+[ ] 3.0 - _NEW FEATURES_
