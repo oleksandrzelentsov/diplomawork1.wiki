@@ -28,6 +28,7 @@ Some other notes:
   * `/terms/<number>`
   * `/terms/<number>/delete`
   * `/terms/<number>/upvote`
+
 ## Back-end
 * Authentication
 * Term has category, creator, author
