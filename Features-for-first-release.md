@@ -10,7 +10,16 @@ Pages:
 There are [mocks diagrams](https://github.com/saze1997/diplomawork1/blob/master/docs/diagrams/pdf/windows_mocks.pdf)
 and [transition diagrams](https://github.com/saze1997/diplomawork1/blob/master/docs/diagrams/pdf/client_windows.pdf) for transitions between them.
 
-Some other notes:
+## Back-end
+* Authentication
+* Term has category, creator, author
+* Term popularity model
+  * Users add private terms
+  * Users rise term's popularity by approving them
+  * Terms with popularity higher than average popularity go public
+  * Public terms never go private
+
+## Some other notes
 
 * Some server queries:
   * get all terms available for user
@@ -28,12 +37,3 @@ Some other notes:
   * `/terms/<number>`
   * `/terms/<number>/delete`
   * `/terms/<number>/upvote`
-
-## Back-end
-* Authentication
-* Term has category, creator, author
-* Term popularity model
-  * Users add private terms
-  * Users rise term's popularity by approving them
-  * Terms with popularity higher than average popularity go public
-  * Public terms never go private
