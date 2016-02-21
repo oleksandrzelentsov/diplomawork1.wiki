@@ -37,3 +37,6 @@ and [transition diagrams](https://github.com/saze1997/diplomawork1/blob/master/d
   * `/terms/<number>` - term page
   * `/terms/<number>/delete` - delete term
   * `/terms/<number>/upvote` - term approvement
+* AJAX:
+  * `/api/get/terms` - get all terms for current user
+  * `/api/get/authors` - get all authors
