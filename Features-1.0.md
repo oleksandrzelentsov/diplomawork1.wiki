@@ -19,6 +19,21 @@ and [transition diagrams](https://github.com/saze1997/diplomawork1/blob/master/d
   * Terms with popularity higher than average popularity go public
   * Public terms never go private
 
+### URLs
+
+#### Basic
+  * `/login` - log in page
+  * `/logout` - log out page
+  * `/register` - registration form
+  * `/terms` - main form
+  * `/terms/add` - add new term
+  * `/terms/<number>` - term page
+  * `/terms/<number>/delete` - delete term
+  * `/terms/<number>/upvote` - term approvement
+##### AJAX
+  * `/api/get/terms` - get all terms for current user
+  * `/api/get/authors` - get all authors
+
 ## Some other notes
 
 * Some server queries:
@@ -28,15 +43,3 @@ and [transition diagrams](https://github.com/saze1997/diplomawork1/blob/master/d
   * delete term
   * log in
   * log out
-* URLs
-  * `/login` - log in page
-  * `/logout` - log out page
-  * `/register` - registration form
-  * `/terms` - main form
-  * `/terms/add` - add new term
-  * `/terms/<number>` - term page
-  * `/terms/<number>/delete` - delete term
-  * `/terms/<number>/upvote` - term approvement
-* AJAX:
-  * `/api/get/terms` - get all terms for current user
-  * `/api/get/authors` - get all authors
