@@ -30,7 +30,7 @@ and [transition diagrams](https://github.com/saze1997/diplomawork1/blob/master/d
 
 #### Basic
   * `/login` - log in page (for more info see [wiki page](https://github.com/saze1997/diplomawork1/wiki/Login-page))
-  * `/logout` - log out page
+  * `/logout` - log out page (for more info see [wiki page](https://github.com/saze1997/diplomawork1/wiki/Logout-page))
   * `/register` - registration form
   * `/terms` - main form
   * `/terms/add` - add new term
