@@ -18,6 +18,13 @@ and [transition diagrams](https://github.com/saze1997/diplomawork1/blob/master/d
   * Users rise term's popularity by approving them
   * Terms with popularity higher than average popularity go public
   * Public terms never go private
+* Some server queries:
+  * get all terms available for user
+  * grant access to term for user
+  * add term
+  * delete term
+  * log in
+  * log out
 
 ### URLs
 
@@ -34,13 +41,3 @@ and [transition diagrams](https://github.com/saze1997/diplomawork1/blob/master/d
 ##### AJAX
   * `/api/get/terms` - get all terms for current user
   * `/api/get/authors` - get all authors
-
-## Some other notes
-
-* Some server queries:
-  * get all terms available for user
-  * grant access to term for user
-  * add term
-  * delete term
-  * log in
-  * log out
