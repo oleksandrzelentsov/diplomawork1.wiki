@@ -29,7 +29,7 @@ and [transition diagrams](https://github.com/saze1997/diplomawork1/blob/master/d
 ### URLs
 
 #### Basic
-  * `/login` - log in page, for more info see [wiki page](https://github.com/saze1997/diplomawork1/wiki/Login-page)
+  * `/login` - log in page (for more info see [wiki page](https://github.com/saze1997/diplomawork1/wiki/Login-page))
   * `/logout` - log out page
   * `/register` - registration form
   * `/terms` - main form
