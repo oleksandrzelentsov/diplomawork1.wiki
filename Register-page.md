@@ -2,10 +2,10 @@
 This form gives an opportunity to register new user.
 
 ## POST parameters
-* *email
-* *username
-* *password
+* __email__
+* __username__
+* __password__
 * first_name
 * middle_name
 * last_name
-* *staff
+* __staff__
