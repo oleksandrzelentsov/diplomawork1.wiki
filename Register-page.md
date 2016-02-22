@@ -1,8 +1,5 @@
 ## Description
 This form gives an opportunity to register new user.
-<script type="text/javascript">
-window.onload += function(){alarm("Hello");}
-</script>
 
 ## POST parameters
 * __email__
@@ -12,3 +9,6 @@ window.onload += function(){alarm("Hello");}
 * middle_name
 * last_name
 * __staff__
+
+## Behavior
+If all necessary parameters are given, server checks if there is any user with same email or username, and if there is such user, JS displays an error. If there is no such user, the mail server sends the confirmation message to given e-mail.
