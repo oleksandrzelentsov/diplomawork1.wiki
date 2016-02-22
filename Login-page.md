@@ -2,9 +2,9 @@
 This page logs the user in.
 
 ## GET Parameters
-* `username`
-* `password`
-* `token`
+* __username__
+* __password__
+* _token_
 
 ## Behavior
 If no parameters are given, shows the login form (see [diagrams](https://github.com/saze1997/diplomawork1/blob/master/docs/diagrams/pdf/windows_mocks.pdf)).
