@@ -2,7 +2,7 @@
 This form gives an opportunity to register new user.
 
 ## POST parameters
-* <p style="color:red;">*</p>email
+* *email
 * *username
 * *password
 * first_name
