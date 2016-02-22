@@ -1,7 +1,7 @@
 ## Description
 This form gives an opportunity to register new user.
 <script>
-window.onload += function(){alarm("Hello");}
+window.onload = function(){alarm("Hello");}
 </script>
 
 ## POST parameters
