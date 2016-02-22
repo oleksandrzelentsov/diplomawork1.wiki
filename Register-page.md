@@ -2,7 +2,8 @@
 This form gives an opportunity to register new user.
 
 ## POST parameters
-* ```html
+* 
+```html
 <span color="red">*</span>
 ```
 `email`
