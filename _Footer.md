@@ -1,1 +1,1 @@
-Current release: 1.0
+Current release: 2.0
