@@ -1,1 +1,1 @@
-Current release: `no current release`
+Current release: 1.0
